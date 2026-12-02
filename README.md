@@ -62,31 +62,25 @@
 ### Projects
 
 <p align="center">
-  <a href="https://github.com/beginwithu/quattro-hypr">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=beginwithu&repo=quattro-hypr&theme=nord&hide_border=true" alt="quattro-hypr" />
-  </a>
-  <a href="https://github.com/beginwithu/agent-skills">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=beginwithu&repo=agent-skills&theme=nord&hide_border=true" alt="agent-skills" />
-  </a>
-  <a href="https://github.com/beginwithu/ohmydwl">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=beginwithu&repo=ohmydwl&theme=nord&hide_border=true" alt="ohmydwl" />
-  </a>
+  <a href="https://github.com/beginwithu/quattro-hypr"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=beginwithu&repo=quattro-hypr&theme=nord&border_color=4c566a&description_lines_count=2" alt="quattro-hypr" /></a>
+  <a href="https://github.com/beginwithu/agent-skills"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=beginwithu&repo=agent-skills&theme=nord&border_color=4c566a&description_lines_count=2" alt="agent-skills" /></a>
+  <br />
+  <a href="https://github.com/beginwithu/ohmydwl"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=beginwithu&repo=ohmydwl&theme=nord&border_color=4c566a&description_lines_count=2" alt="ohmydwl" /></a>
+  <a href="https://github.com/beginwithu/fish-config"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=beginwithu&repo=fish-config&theme=nord&border_color=4c566a&description_lines_count=2" alt="fish-config" /></a>
 </p>
 
 ### Activity and stats
 
 <p align="center">
-  <a href="https://github.com/beginwithu">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=beginwithu&theme=nord_dark" alt="Profile contribution details" width="92%" />
-  </a>
+  <a href="https://github.com/beginwithu"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=beginwithu&theme=nord_dark" alt="Profile contribution details" width="92%" /></a>
 </p>
 
 <details open>
   <summary><b>GitHub stats and top languages</b></summary>
   <br />
   <p align="center">
-    <img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=beginwithu&show_icons=true&include_all_commits=true&theme=nord&hide_border=true" alt="GitHub stats" />
-    <img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=beginwithu&layout=compact&theme=nord&hide_border=true" alt="Top languages" />
+    <img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=beginwithu&show_icons=true&include_all_commits=true&hide_rank=true&hide=issues&theme=nord&border_color=4c566a" alt="GitHub stats" />
+    <img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=beginwithu&layout=compact&langs_count=8&theme=nord&border_color=4c566a" alt="Top languages" />
   </p>
 </details>
 
@@ -106,10 +100,6 @@
   <summary><b>Commit streak</b></summary>
   <br />
   <p align="center">
-    <img height="175" src="https://streak-stats.demolab.com/?user=beginwithu&theme=nord&hide_border=true" alt="GitHub streak" />
+    <img height="175" src="https://streak-stats.demolab.com/?user=beginwithu&theme=nord&border=4c566a" alt="GitHub streak" />
   </p>
 </details>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5e81ac,50:4c566a,100:2e3440&height=100&section=footer" alt="footer wave" width="100%" />
-</p>
