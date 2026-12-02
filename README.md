@@ -28,24 +28,25 @@
 
 ```text
                   -`
-                 .o+`                   beginwithu@arch
-                `ooo/                   -------------------------------------
-               `+oooo:                  OS         Arch Linux
-              `+oooooo:                 WM         dwl
-              -+oooooo+:                Shell      fish, bash
-            `/:-:++oooo+:               Terminal   foot
-           `/++++/+++++++:              Editor     Neovim
-          `/++++++++++++++:             Languages  C, C++, Python, QML, Lua
-         `/+++ooooooooooooo/`
-        ./ooosssso++osssssso+`          Projects   quattro-hypr, agent-skills, ohmydwl
-       .oossssso-````/ossssss+`        
-      -osssssso.      :ssssssso.        Themes     Nord
-     :osssssss/        osssso+++.        
-    /ossssssss/        +ssssooo/-       ●  ●  ●  ●  ●  ●  ●  ●
-  `/ossssso+/:-        -:/+osssso+-     
- `+sso+:-`                 `.-/+oso:
+                 .o+`                   ┌──────────────────────Software──────────────────────┐
+                `ooo/                   OS:  Quattro (Arch Linux)
+               `+oooo:                  │ ├─ Kernel:   Linux zen
+              `+oooooo:                 │ ├─ WM:       dwl / Hyprland (Wayland)
+              -+oooooo+:                │ ├─ Terminal: foot + tmux + starship
+            `/:-:++oooo+:               │ ├─ Shell:    fish / bash
+           `/++++/+++++++:              │ ├─ Editor:   Neovim
+          `/++++++++++++++:             │ ├─ Theme:    Nord / Gruvbox  ●●●●●●●
+         `/+++ooooooooooooo/`           │ └─ Font:     JetBrainsMono Nerd Font
+        ./ooosssso++osssssso+`          └────────────────────────────────────────────────────┘
+       .oossssso-````/ossssss+`
+      -osssssso.      :ssssssso.        ┌──────────────────────Projects──────────────────────┐
+     :osssssss/        osssso+++.       │ ├─ Desktop:  quattro-hypr (QML, Lua, C++, Bash)
+    /ossssssss/        +ssssooo/-       │ ├─ WM:       ohmydwl (C)
+  `/ossssso+/:-        -:/+osssso+-     │ └─ Agents:   agent-skills (1,148 SKILL.md, Python)
+ `+sso+:-`                 `.-/+oso:    └────────────────────────────────────────────────────┘
 `++:.                           `-/+/
 .`                                 `/
+
 ```
 
 </details>
