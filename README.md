@@ -72,13 +72,6 @@
   </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/beginwithu/fish-config"><img src="https://img.shields.io/badge/dotfiles-fish--config-5e81ac?style=for-the-badge&logo=gnubash&logoColor=eceff4&labelColor=2e3440" alt="fish-config" /></a>
-  <a href="https://github.com/beginwithu/foot-btw"><img src="https://img.shields.io/badge/terminal-foot--btw-88c0d0?style=for-the-badge&logo=linux&logoColor=eceff4&labelColor=2e3440" alt="foot-btw" /></a>
-  <a href="https://github.com/beginwithu/starship"><img src="https://img.shields.io/badge/prompt-starship-81a1c1?style=for-the-badge&logo=starship&logoColor=eceff4&labelColor=2e3440" alt="starship" /></a>
-  <a href="https://github.com/beginwithu/idk"><img src="https://img.shields.io/badge/notes-arch--btw-a3be8c?style=for-the-badge&logo=archlinux&logoColor=eceff4&labelColor=2e3440" alt="arch notes" /></a>
-</p>
-
 ### Activity and stats
 
 <p align="center">
