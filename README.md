@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=88C0D0&center=true&vCenter=true&width=660&lines=Hyprland+%2B+Quickshell+desktop+on+Arch+Linux;Personal+dwl+Wayland+compositor+in+C;1%2C148+open-source+SKILL.md+skills+for+AI+agents" alt="typing banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=88C0D0&center=true&vCenter=true&width=660&lines=Hyprland+%2B+Quickshell+desktop+on+Arch+Linux;Personal+dwl+Wayland+compositor+in+C;1%2C149+open-source+SKILL.md+skills+for+AI+agents" alt="typing banner" />
 </p>
 
 <p align="center">
   <a href="https://github.com/beginwithu/quattro-hypr"><img src="https://img.shields.io/badge/Arch_Linux-quattro--hypr-5e81ac?style=for-the-badge&logo=archlinux&logoColor=eceff4&labelColor=2e3440" alt="Arch Linux" /></a>
   <a href="https://github.com/beginwithu/quattro-hypr"><img src="https://img.shields.io/badge/Wayland-Hyprland_%2B_Quickshell-88c0d0?style=for-the-badge&logo=qt&logoColor=eceff4&labelColor=2e3440" alt="Hyprland and Quickshell" /></a>
   <a href="https://github.com/beginwithu/ohmydwl"><img src="https://img.shields.io/badge/dwl-C_Setup-81a1c1?style=for-the-badge&logo=c&logoColor=eceff4&labelColor=2e3440" alt="dwl in C" /></a>
-  <a href="https://github.com/beginwithu/agent-skills"><img src="https://img.shields.io/badge/Agent_Skills-1148_Skills-8fbcbb?style=for-the-badge&logo=markdown&logoColor=eceff4&labelColor=2e3440" alt="Agent Skills" /></a>
+  <a href="https://github.com/beginwithu/agent-skills"><img src="https://img.shields.io/badge/Agent_Skills-1149_Skills-8fbcbb?style=for-the-badge&logo=markdown&logoColor=eceff4&labelColor=2e3440" alt="Agent Skills" /></a>
 </p>
 
 <p align="center">
