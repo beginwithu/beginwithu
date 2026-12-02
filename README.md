@@ -72,8 +72,8 @@
   <summary><b>GitHub stats and top languages</b></summary>
   <br />
   <p align="center">
-    <img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=beginwithu&show_icons=true&include_all_commits=true&hide_rank=true&hide=issues&theme=nord&border_color=4c566a" alt="GitHub stats" />
-    <img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=beginwithu&layout=compact&langs_count=8&theme=nord&border_color=4c566a" alt="Top languages" />
+    <img src="https://github-readme-stats-fast.vercel.app/api?username=beginwithu&show_icons=true&include_all_commits=true&hide_rank=true&hide=issues&line_height=29&theme=nord&border_color=4c566a" alt="GitHub stats" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=beginwithu&layout=compact&langs_count=8&theme=nord&border_color=4c566a" alt="Top languages" />
   </p>
 </details>
 
