@@ -53,37 +53,4 @@
   </a>
 </p>
 
-### Activity and stats
 
-<p align="center">
-  <a href="https://github.com/beginwithu"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=beginwithu&theme=nord_dark" alt="Profile contribution details" width="92%" /></a>
-</p>
-
-<details open>
-  <summary><b>GitHub stats and top languages</b></summary>
-  <br />
-  <p align="center">
-    <img src="https://github-readme-stats-fast.vercel.app/api?username=beginwithu&show_icons=true&include_all_commits=true&hide_rank=true&hide=issues&line_height=29&theme=nord&border_color=4c566a" alt="GitHub stats" />
-    <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=beginwithu&layout=compact&langs_count=8&theme=nord&border_color=4c566a" alt="Top languages" />
-  </p>
-</details>
-
-<details>
-  <summary><b>Language breakdown and coding hours (UTC+7)</b></summary>
-  <br />
-  <p align="center">
-    <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=beginwithu&theme=nord_dark" alt="Repos per language" />
-    <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=beginwithu&theme=nord_dark" alt="Most commit language" />
-  </p>
-  <p align="center">
-    <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=beginwithu&theme=nord_dark&utcOffset=7" alt="Productive coding time WIB" />
-  </p>
-</details>
-
-<details open>
-  <summary><b>Commit streak</b></summary>
-  <br />
-  <p align="center">
-    <img height="175" src="https://streak-stats.demolab.com/?user=beginwithu&theme=nord&border=4c566a" alt="GitHub streak" />
-  </p>
-</details>
