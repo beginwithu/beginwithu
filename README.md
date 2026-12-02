@@ -17,12 +17,6 @@
   <samp>Building Wayland desktops on Arch Linux and open-source tooling for AI coding agents.<br/>Writing C, Python, QML, Lua, and Bash.</samp>
 </p>
 
-<p align="center">
-  <a href="https://github.com/beginwithu/quattro-hypr">
-    <img src="https://raw.githubusercontent.com/beginwithu/quattro-hypr/main/showcase.webp" alt="quattro-hypr desktop showcase" width="92%" />
-  </a>
-</p>
-
 <details open>
   <summary><b>System and workflow (fastfetch)</b></summary>
 
