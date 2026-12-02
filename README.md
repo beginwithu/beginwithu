@@ -31,11 +31,11 @@
                  .o+`                   ┌──────────────────────Software──────────────────────┐
                 `ooo/                   OS:  Quattro (Arch Linux)
                `+oooo:                  │ ├─ Kernel:   Linux zen
-              `+oooooo:                 │ ├─ WM:       dwl / Hyprland (Wayland)
-              -+oooooo+:                │ ├─ Terminal: foot + tmux + starship
+              `+oooooo:                 │ ├─ WM:       dwl
+              -+oooooo+:                │ ├─ Terminal: foot  
             `/:-:++oooo+:               │ ├─ Shell:    fish / bash
            `/++++/+++++++:              │ ├─ Editor:   Neovim
-          `/++++++++++++++:             │ ├─ Theme:    Nord / Gruvbox  ●●●●●●●
+          `/++++++++++++++:             │ ├─ Theme:    Nord  ●●●●●●●
          `/+++ooooooooooooo/`           │ └─ Font:     JetBrainsMono Nerd Font
         ./ooosssso++osssssso+`          └────────────────────────────────────────────────────┘
        .oossssso-````/ossssss+`
