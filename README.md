@@ -31,18 +31,18 @@
                  .o+`                   beginwithu@arch
                 `ooo/                   -------------------------------------
                `+oooo:                  OS         Arch Linux
-              `+oooooo:                 WM         Hyprland / dwl
-              -+oooooo+:                Shell      Quickshell, fish, bash
-            `/:-:++oooo+:               Terminal   foot, tmux, starship
+              `+oooooo:                 WM         dwl
+              -+oooooo+:                Shell      fish, bash
+            `/:-:++oooo+:               Terminal   foot
            `/++++/+++++++:              Editor     Neovim
           `/++++++++++++++:             Languages  C, C++, Python, QML, Lua
          `/+++ooooooooooooo/`
         ./ooosssso++osssssso+`          Projects   quattro-hypr, agent-skills, ohmydwl
-       .oossssso-````/ossssss+`         Configs    fish-config, foot-btw, starship
-      -osssssso.      :ssssssso.
-     :osssssss/        osssso+++.       Themes     Nord, Catppuccin, Gruvbox, Rose Pine
-    /ossssssss/        +ssssooo/-
-  `/ossssso+/:-        -:/+osssso+-     ●  ●  ●  ●  ●  ●  ●  ●
+       .oossssso-````/ossssss+`        
+      -osssssso.      :ssssssso.        Themes     Nord
+     :osssssss/        osssso+++.        
+    /ossssssss/        +ssssooo/-       ●  ●  ●  ●  ●  ●  ●  ●
+  `/ossssso+/:-        -:/+osssso+-     
  `+sso+:-`                 `.-/+oso:
 `++:.                           `-/+/
 .`                                 `/
