@@ -29,7 +29,7 @@
 ```text
                   -`
                  .o+`                   ┌──────────────────────Software──────────────────────┐
-                `ooo/                   OS:  Quattro (Arch Linux)
+                `ooo/                   OS: Arch Linux
                `+oooo:                  │ ├─ Kernel:   Linux zen
               `+oooooo:                 │ ├─ WM:       dwl
               -+oooooo+:                │ ├─ Terminal: foot  
