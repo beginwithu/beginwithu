@@ -17,34 +17,6 @@
   <samp>Building Wayland desktops on Arch Linux and open-source tooling for AI coding agents.<br/>Writing C, Python, QML, Lua, and Bash.</samp>
 </p>
 
-<details open>
-  <summary><b>System and workflow (fastfetch)</b></summary>
-
-```text
-                  -`
-                 .o+`                   ┌──────────────────────Software──────────────────────┐
-                `ooo/                   OS: Arch Linux
-               `+oooo:                  │ ├─ Kernel:   Linux zen
-              `+oooooo:                 │ ├─ WM:       dwl
-              -+oooooo+:                │ ├─ Terminal: foot  
-            `/:-:++oooo+:               │ ├─ Shell:    fish / bash
-           `/++++/+++++++:              │ ├─ Editor:   Neovim
-          `/++++++++++++++:             │ ├─ Theme:    Nord  ●●●●●●●
-         `/+++ooooooooooooo/`           │ └─ Font:     JetBrainsMono Nerd Font
-        ./ooosssso++osssssso+`          └────────────────────────────────────────────────────┘
-       .oossssso-````/ossssss+`
-      -osssssso.      :ssssssso.        ┌──────────────────────Projects──────────────────────┐
-     :osssssss/        osssso+++.       │ ├─ Desktop:  quattro-hypr (QML, Lua, C++, Bash)
-    /ossssssss/        +ssssooo/-       │ ├─ WM:       ohmydwl (C)
-  `/ossssso+/:-        -:/+osssso+-     │ └─ Agents:   agent-skills (1,148 SKILL.md, Python)
- `+sso+:-`                 `.-/+oso:    └────────────────────────────────────────────────────┘
-`++:.                           `-/+/
-.`                                 `/
-
-```
-
-</details>
-
 ### Stack
 
 <p align="center">
