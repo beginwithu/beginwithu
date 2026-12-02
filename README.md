@@ -53,15 +53,6 @@
   </a>
 </p>
 
-### Projects
-
-<p align="center">
-  <a href="https://github.com/beginwithu/quattro-hypr"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=beginwithu&repo=quattro-hypr&theme=nord&border_color=4c566a&description_lines_count=2" alt="quattro-hypr" /></a>
-  <a href="https://github.com/beginwithu/agent-skills"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=beginwithu&repo=agent-skills&theme=nord&border_color=4c566a&description_lines_count=2" alt="agent-skills" /></a>
-  <br />
-  <a href="https://github.com/beginwithu/ohmydwl"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=beginwithu&repo=ohmydwl&theme=nord&border_color=4c566a&description_lines_count=2" alt="ohmydwl" /></a>
-</p>
-
 ### Activity and stats
 
 <p align="center">
