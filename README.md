@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=88C0D0&center=true&vCenter=true&width=660&lines=Hyprland+%2B+Quickshell+desktop+on+Arch+Linux;Personal+dwl+Wayland+compositor+in+C;1%2C149+open-source+SKILL.md+skills+for+AI+agents" alt="typing banner" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=88C0D0&center=true&vCenter=true&width=660&lines=Hyprland+%2B+Quickshell+desktop+on+Arch+Linux;Personal+dwl+Wayland+compositor+in+C;1%2C148+open-source+SKILL.md+skills+for+AI+agents" alt="typing banner" />
 </p>
 
 <p align="center">
