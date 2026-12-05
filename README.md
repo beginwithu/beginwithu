@@ -16,13 +16,3 @@
 <p align="center">
   <samp>Building Wayland desktops on Arch Linux and open-source tooling for AI coding agents.<br/>Writing C, Python, QML, Lua, and Bash.</samp>
 </p>
-
-### Stack
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,py,lua,qt,bash,md,arch,linux,neovim,cmake,git,github,githubactions&perline=7&theme=dark" alt="Languages and tools" />
-  </a>
-</p>
-
-
