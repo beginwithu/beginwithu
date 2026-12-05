@@ -12,7 +12,3 @@
   <a href="https://github.com/beginwithu/ohmydwl"><img src="https://img.shields.io/badge/dwl-C_Setup-81a1c1?style=for-the-badge&logo=c&logoColor=eceff4&labelColor=2e3440" alt="dwl in C" /></a>
   <a href="https://github.com/beginwithu/agent-skills"><img src="https://img.shields.io/badge/Agent_Skills-1149_Skills-8fbcbb?style=for-the-badge&logo=markdown&logoColor=eceff4&labelColor=2e3440" alt="Agent Skills" /></a>
 </p>
-
-<p align="center">
-  <samp>Building Wayland desktops on Arch Linux and open-source tooling for AI coding agents.<br/>Writing C, Python, QML, Lua, and Bash.</samp>
-</p>
